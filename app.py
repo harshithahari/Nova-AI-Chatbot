@@ -20,7 +20,7 @@ from database import (
 )
 
 
-# ---------------- PAGE CONFIGURATION ----------------
+# ---------------- PAGE CONFIGURATION ------------------
 
 st.set_page_config(
     page_title="Nova AI Chat",
